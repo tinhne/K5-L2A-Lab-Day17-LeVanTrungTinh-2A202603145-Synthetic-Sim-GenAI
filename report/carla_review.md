@@ -306,8 +306,8 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
 
 - 3 vấn đề lặp lại nhiều nhất:
   1. **Xe buýt sai vị trí và lỗi vật lý.** Ước tính từ chiều cao box (f ≈ 480 px, xe Rosa cao ~2,6 m), xe buýt chỉ cách camera ~4–6 m ở cả 30 ảnh, trong khi kịch bản yêu cầu 10–12 m. Xe luôn gần vuông góc và chiếm 55–75% chiều ngang khung. 10/30 ảnh xe buýt chạm, đâm hoặc xuyên vào tường, nhà, trụ, cây (02 cây xuyên nóc; 08, 09, 13, 15, 20, 22, 23, 26, 30 đầu xe dính vào tường/trụ), và nhiều ảnh xe chồm lên vỉa hè hoặc bánh nhấc khỏi mặt đường (02, 04, 05, 10, 11, 16, 17).
-  2. **Không thấy mưa, đêm chưa ra đêm.** Không ảnh nào có hạt hay vệt mưa, chỉ một số ảnh có mặt đường bóng ướt (07, 08, 19, 26…). 26/30 ảnh có độ sáng trung bình 70–114/255, trông như chiều muộn, chỉ 24, 25, 27 thật sự tối. Có 5 ảnh trong hầm hoặc dưới đường trên cao (08, 20, 22, 24, 26), nơi không thể có mưa.
-  3. **Thiếu đa dạng và mật độ.** Người chính là cùng một model áo nâu ở cả 30 ảnh, luôn thấy trọn (vis 1.00 ở 30/30) và luôn đứng trước xe buýt. Chỉ 2/30 ảnh có người phụ (16, 28), mà cả hai đứng trên vỉa hè chứ không khuất sau xe buýt. 17/30 ảnh không thấy xe con nào, và không ảnh nào có xe con trong làn phía trước. Danh sách actor có 3–43 vật mỗi ảnh nhưng gần như tất cả bị che hết. Nền lặp lại: các cặp 02–15, 03–11, 05–12, 16–28 gần trùng (dHash lệch ≤10/64).
+  2. **Không thấy mưa, đêm chưa ra đêm.** Không ảnh nào có hạt hay vệt mưa, chỉ một số ảnh có mặt đường bóng ướt (07, 08, 19, 26…). 26/30 ảnh có độ sáng trung bình 70–114/255, trông như chiều muộn; 4 ảnh dưới 70 (10, 24, 25, 27), trong đó chỉ 24, 25, 27 thật sự tối. Có 5 ảnh trong hầm hoặc dưới đường trên cao (08, 20, 22, 24, 26), nơi không thể có mưa.
+  3. **Thiếu đa dạng và mật độ.** Người chính là cùng một model áo nâu ở cả 30 ảnh, luôn thấy trọn (vis 1.00 ở 30/30) và luôn đứng trước xe buýt. Chỉ 2/30 ảnh có người phụ (16, 28), mà cả hai đứng trên vỉa hè chứ không khuất sau xe buýt. 20/30 ảnh không có box xe con nào (24/30 nếu bỏ các vệt dưới gầm và chấm xa ở 05, 08, 26, 30), và không ảnh nào có xe con trong làn phía trước. Danh sách actor có 3–43 vật mỗi ảnh nhưng gần như tất cả bị che hết. Nền lặp lại: các cặp 02–15, 03–11, 05–12, 16–28 gần trùng (dHash lệch ≤10/64).
   - Về nhãn: box và mask khớp nhau ở cả 30 ảnh (box = biên của mask, class PNG đúng lớp), nhưng có 8 box nên lọc vì quá nhỏ hoặc gần như không nhìn thấy: 05 car#4, 07 car#7, 08 car#2, 13 car#2, 21 car#2, 25 car#2, 26 car#4, 30 car#2. Ngoài ra visibility chỉ tính che khuất hình học nên không phản ánh độ tối (ảnh 24, 27: người gần như chìm trong bóng nhưng vis = 1.00).
 - Tình huống còn thiếu:
   - Người bị xe buýt che một phần (vis 0,2–0,7) đang bước ra từ đầu hoặc đuôi xe, tức đúng ca nguy hiểm của kịch bản.
@@ -327,7 +327,7 @@ Kịch bản của lô: xem [SCENARIO.md](../SCENARIO.md). Mỗi ảnh điền 3
   | Mặt trời | −8° nhưng ảnh còn sáng | −15…−20° để ra đêm thật, giữ 20% frame ở −8° |
   | Người chính | 1 model, vis 1.00 | random trong toàn bộ walker blueprint, có trẻ em; 50% frame bị bus che 30–70% |
   | Người phụ | 2/30 ảnh, đứng vỉa hè | 1–3 người, ít nhất một người sau xe buýt |
-  | Xe con | 17/30 ảnh không có | 1 xe trong làn phía trước 15–25 m + 1 xe ngược chiều bật đèn |
+  | Xe con | 20/30 ảnh không có | 1 xe trong làn phía trước 15–25 m + 1 xe ngược chiều bật đèn |
   | Mật độ | 40 xe/20 người rải cả bản đồ | spawn trong bán kính 50 m quanh xe mình |
   | Bản đồ, lấy mẫu | Town03, frame gần trùng | thêm Town05, Town10HD; bỏ frame có dHash lệch < 10 so với frame đã giữ |
   | Lọc nhãn | giữ cả box 3×3 px | bỏ box có cạnh < 20 px hoặc vis < 0.1; thêm cờ low-light khi độ sáng trong box < 30/255 |
