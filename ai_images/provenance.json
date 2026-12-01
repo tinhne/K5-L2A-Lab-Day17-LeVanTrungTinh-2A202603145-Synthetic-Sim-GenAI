@@ -1,0 +1,762 @@
+[
+  {
+    "file": "g1_01.png",
+    "group": "g1",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked city bus, morning, shophouses, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173000,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g1_02.png",
+    "group": "g1",
+    "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked city bus, morning, shophouses, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173001,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g1_03.png",
+    "group": "g1",
+    "prompt": "dashcam photo, Vietnam neighborhood street, schoolchild running into the road from behind a parked white bus, afternoon, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173010,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g1_04.png",
+    "group": "g1",
+    "prompt": "dashcam photo, Vietnam neighborhood street, schoolchild running into the road from behind a parked white bus, afternoon, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173011,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g1_05.png",
+    "group": "g1",
+    "prompt": "dashcam photo, street in front of a Vietnamese school, yellow minibus parked at the curb, boy chasing a ball into the road, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173020,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g1_06.png",
+    "group": "g1",
+    "prompt": "dashcam photo, street in front of a Vietnamese school, yellow minibus parked at the curb, boy chasing a ball into the road, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173021,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g1_07.png",
+    "group": "g1",
+    "prompt": "dashcam photo, Vietnamese street after rain, wet asphalt, child in a raincoat stepping out from behind a parked bus, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173030,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g1_08.png",
+    "group": "g1",
+    "prompt": "dashcam photo, Vietnamese street after rain, wet asphalt, child in a raincoat stepping out from behind a parked bus, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173031,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g2_01.png",
+    "group": "g2",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing a zebra crossing, wet road reflections, headlights, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173100,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g2_02.png",
+    "group": "g2",
+    "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing a zebra crossing, wet road reflections, headlights, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173101,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g2_03.png",
+    "group": "g2",
+    "prompt": "dashcam photo, rainy night in Hanoi, person in a raincoat crossing the road, city bus at a bus stop, tail lights reflecting on wet asphalt, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173110,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g2_04.png",
+    "group": "g2",
+    "prompt": "dashcam photo, rainy night in Hanoi, person in a raincoat crossing the road, city bus at a bus stop, tail lights reflecting on wet asphalt, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173111,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "không có người đi bộ, góc máy sát mặt đường, nhòe vệt đèn"
+  },
+  {
+    "file": "g2_05.png",
+    "group": "g2",
+    "prompt": "dashcam photo, night, heavy rain, two pedestrians crossing in front of a stopped bus, rain streaks in headlights, puddles, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173120,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "không có người và xe, chỉ thấy mặt đường ướt"
+  },
+  {
+    "file": "g2_06.png",
+    "group": "g2",
+    "prompt": "dashcam photo, night, heavy rain, two pedestrians crossing in front of a stopped bus, rain streaks in headlights, puddles, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173121,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g2_07.png",
+    "group": "g2",
+    "prompt": "dashcam photo, wide Hanoi boulevard at night, rain, pedestrian in dark clothes crossing, cars ahead, wet reflections, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173130,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g2_08.png",
+    "group": "g2",
+    "prompt": "dashcam photo, wide Hanoi boulevard at night, rain, pedestrian in dark clothes crossing, cars ahead, wet reflections, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173131,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g3_01.png",
+    "group": "g3",
+    "prompt": "dashcam photo, narrow Vietnamese alley, daytime, cars parked along the wall, people walking, overhead electric wires, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173200,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g3_02.png",
+    "group": "g3",
+    "prompt": "dashcam photo, narrow Vietnamese alley, daytime, cars parked along the wall, people walking, overhead electric wires, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173201,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g3_03.png",
+    "group": "g3",
+    "prompt": "dashcam photo, narrow alley in Hanoi, parked van and sedan, children playing, elderly woman sitting by a doorway, daytime, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173210,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "chân dung người ngồi trước cửa, không phải góc nhìn dashcam"
+  },
+  {
+    "file": "g3_04.png",
+    "group": "g3",
+    "prompt": "dashcam photo, narrow alley in Hanoi, parked van and sedan, children playing, elderly woman sitting by a doorway, daytime, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173211,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "chân dung nhóm người ngồi trước cửa, không phải góc nhìn dashcam"
+  },
+  {
+    "file": "g3_05.png",
+    "group": "g3",
+    "prompt": "dashcam photo, Saigon alley, street vendor pushing a food cart, pedestrians, small car parked on the sidewalk, sunny day, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173220,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g3_06.png",
+    "group": "g3",
+    "prompt": "dashcam photo, Saigon alley, street vendor pushing a food cart, pedestrians, small car parked on the sidewalk, sunny day, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173221,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g3_07.png",
+    "group": "g3",
+    "prompt": "dashcam photo, Vietnamese market alley in the morning, many pedestrians shopping, small truck parked ahead, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173230,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g3_08.png",
+    "group": "g3",
+    "prompt": "dashcam photo, Vietnamese market alley in the morning, many pedestrians shopping, small truck parked ahead, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173231,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g4_01.png",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead with hazy tail lights, person on the roadside, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173300,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g4_02.png",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead with hazy tail lights, person on the roadside, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173301,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "ảnh phơi sáng dài (vệt đèn), không có người/xe rõ"
+  },
+  {
+    "file": "g4_03.png",
+    "group": "g4",
+    "prompt": "dashcam photo, mountain road in northern Vietnam, thick fog, coach bus with headlights on, pedestrian walking on the shoulder, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173310,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g4_04.png",
+    "group": "g4",
+    "prompt": "dashcam photo, mountain road in northern Vietnam, thick fog, coach bus with headlights on, pedestrian walking on the shoulder, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173311,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g4_05.png",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese city street at sunset, sun low ahead, strong backlight glare, silhouettes of pedestrians, bus and cars, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173320,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g4_06.png",
+    "group": "g4",
+    "prompt": "dashcam photo, Vietnamese city street at sunset, sun low ahead, strong backlight glare, silhouettes of pedestrians, bus and cars, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173321,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "ảnh phơi sáng dài (vệt đèn), không có người/xe rõ"
+  },
+  {
+    "file": "g4_07.png",
+    "group": "g4",
+    "prompt": "dashcam photo, foggy morning on a Vietnamese highway, truck parked on the shoulder, person standing next to it, car ahead, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173330,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g4_08.png",
+    "group": "g4",
+    "prompt": "dashcam photo, foggy morning on a Vietnamese highway, truck parked on the shoulder, person standing next to it, car ahead, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173331,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g5_01.png",
+    "group": "g5",
+    "prompt": "dashcam photo, crowded Hanoi street at rush hour, city bus, cars, many motorbikes with riders, pedestrians on the sidewalk, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173400,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g5_02.png",
+    "group": "g5",
+    "prompt": "dashcam photo, crowded Hanoi street at rush hour, city bus, cars, many motorbikes with riders, pedestrians on the sidewalk, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173401,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g5_03.png",
+    "group": "g5",
+    "prompt": "dashcam photo, busy intersection in Ho Chi Minh City at rush hour, green city buses, taxis, pedestrians crossing, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173410,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g5_04.png",
+    "group": "g5",
+    "prompt": "dashcam photo, busy intersection in Ho Chi Minh City at rush hour, green city buses, taxis, pedestrians crossing, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173411,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "góc nhìn từ trên cao, không phải dashcam"
+  },
+  {
+    "file": "g5_05.png",
+    "group": "g5",
+    "prompt": "dashcam photo, rush hour at a Vietnamese bus stop, passengers boarding a bus, queue of cars, motorbikes, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173420,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g5_06.png",
+    "group": "g5",
+    "prompt": "dashcam photo, rush hour at a Vietnamese bus stop, passengers boarding a bus, queue of cars, motorbikes, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173421,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": true,
+    "reject_reason": ""
+  },
+  {
+    "file": "g5_07.png",
+    "group": "g5",
+    "prompt": "dashcam photo, Vietnamese city boulevard at dusk rush hour, headlights on, bus and cars in traffic, pedestrians, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173430,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  },
+  {
+    "file": "g5_08.png",
+    "group": "g5",
+    "prompt": "dashcam photo, Vietnamese city boulevard at dusk rush hour, headlights on, bus and cars in traffic, pedestrians, photorealistic, natural colors, sharp focus",
+    "negative": "cartoon, illustration, painting, 3d render, deformed, distorted limbs, extra limbs, warped wheels, extra wheels, duplicate, blurry, low quality, text, watermark, logo, aerial view, top view, cropped",
+    "seed": 173431,
+    "steps": 30,
+    "guidance_scale": 7.5,
+    "size": [
+      768,
+      432
+    ],
+    "scheduler": "DPMSolverMultistepScheduler",
+    "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "dtype": "fp16",
+    "black_by_safety_checker": false,
+    "kept": false,
+    "reject_reason": "dư (giữ tối đa 6 ảnh/nhóm)"
+  }
+]
